@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "programs": "Programs",
+    "events": "Events",
+    "resources": "Resources",
+    "contact": "Contact",
+    "donate": "Donate"
+  },
+  "home": {
+    "hero": {
+      "slide1": {
+        "title": "WOMEN ADVANCEMENT ORGANIZATION (WAO)",
+        "description": "The weekly staff meeting at WAO boardroom carried out to follow up and get update on the activities from the various field locations across the country."
+      },
+      "slide2": {
+        "title": "WOMEN ADVANCEMENT ORGANIZATION (WAO)",
+        "description": "Football club promoting peace building and psychosocial support among the youth."
+      },
+      "slide3": {
+        "title": "WOMEN ADVANCEMENT ORGANIZATION (WAO)",
+        "description": "Women knitting bed sheets at Gondokoro Island."
+      }
+    },
+    "about": {
+      "title": "About WAO",
+      "readMore": "Read More"
+    },
+    "features": {
+      "title": "Who We Are"
+    },
+    "programs": {
+      "title": "Our Programs"
+    },
+    "testimonials": {
+      "title": "Testimonials"
+    },
+    "partners": {
+      "title": "Our Partners"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "history": {
+      "title": "Our History",
+      "content": "Women Advancement Organization (WAO) is a national non-profit Organization (NNGO), founded in 2012 in Juba, South Sudan, registered by the Relief and Rehabilitation Commission (RRC) registration No.439."
+    },
+    "mission": {
+      "title": "Mission & Vision",
+      "vision": "Vision",
+      "visionText": "Resilient society with sustainable services.",
+      "mission": "Mission",
+      "missionText": "To reduce illiteracy among women and out of school youth, improve their livelihoods, protect their rights and increase their participation in socio-economic activities."
+    },
+    "values": {
+      "title": "Our Core Values",
+      "list": [
+        "Integrity, Accountability and transparency",
+        "Adherence to do no harm principle and neutrality",
+        "Equity and justice",
+        "Effective partnership",
+        "Compassion and solidarity"
+      ]
+    },
+    "team": {
+      "title": "Leadership"
+    }
+  },
+  "programs": {
+    "title": "Our Programs",
+    "overview": "Overview",
+    "projects": "Current Projects"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "form": {
+      "title": "Send us a Message",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "organization": "Organization",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email"
+    }
+  },
+  "donate": {
+    "title": "Donate",
+    "subtitle": "Your support makes a difference",
+    "ways": "Ways to Give",
+    "bank": "Bank Details",
+    "amount": "Select Amount"
+  },
+  "footer": {
+    "about": "About WAO",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Us",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to our newsletter for updates",
+    "copyright": "Copyright"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "search": "Search",
+    "searchPlaceholder": "Search for...",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "backToTop": "Back to Top"
+  },
+  "cookie": {
+    "title": "Cookie Notice",
+    "text": "We use cookies to improve your experience. By continuing to visit this site you agree to our use of cookies.",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}
